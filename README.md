@@ -3,9 +3,9 @@ Mobile Money Transactions: Predicting Financial Hardship
 
 Project Overview
 
-Can mobile money transaction data help identify early signs of financial hardship?
+Can mobile money transaction patterns help identify early signs of financial hardship?
 
-This project explores how machine learning can be used to predict whether a customer is likely to experience liquidity stress within the next 30 days based on their mobile money transaction behaviour.
+The main objective is to develop a supervised machine learning classification model that predicts whether a customer is likely to experience financial stress within the next 30 days.
 
 By identifying early warning signs of financial pressure, financial institutions can better understand customer needs and potentially provide timely financial support.
 
@@ -20,7 +20,7 @@ Target Variable: liquidity_stress_next_30d
 
 Project Workflow
 
-The project follows these major stages:
+The project was carried out through the following stages;
 
 1. Data Cleaning and Preprocessing
 2. Exploratory Data Analysis (EDA)
@@ -47,12 +47,32 @@ The models were evaluated using:
 * ROC-AUC (40% weighting)
 * PR-AUC (additional evaluation metric)
 
+  Key Project Insights
+
+This project demonstrates how customer transaction data can be explored to identify patterns that may indicate financial vulnerability. It also highlights the importance of data preprocessing, feature selection, and model evaluation when building predictive machine learning solutions.
+
+Skills and Knowledge Gained
+
+Through this project, I gained practical experience in:
+
+* Data cleaning and preprocessing using Pandas.
+* Exploratory Data Analysis (EDA).
+* Data visualization using Matplotlib and Seaborn.
+* Feature engineering and data preparation.
+* Building supervised machine learning classification models.
+* Evaluating model performance using Log Loss, ROC-AUC, and PR-AUC.
+* Working with Jupyter Notebook and GitHub.
+
+My Contribution
+
+As a contributor in Group 134, I participated in the collaborative project, gaining practical exposure to data analysis, machine learning workflows, model development, and project documentation.
+
 Repository Contents
 
 * .ipynb – Jupyter Notebook containing the analysis, visualizations, preprocessing, model development, and evaluation.
 * .html – HTML version of the notebook for easy viewing without Jupyter Notebook.
 
-Tools I adopted in the projects
+Tools and Technologies Used
 
 * Python
 * Pandas
@@ -66,9 +86,7 @@ Tools I adopted in the projects
 Project Team
 
 Group 134
-AUTHOR
-SALAM QULZUM OMODOLAPO
-CONTRIBUTOR
-JIREH
+Author: Salam Qulzum Omodolapo
+Contributor: Felix Jireh Favour
 
 This project was completed as part of a group Data Science and Machine Learning challenge.
